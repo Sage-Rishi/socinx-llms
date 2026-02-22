@@ -1,0 +1,39 @@
+{
+  "file_path": "components/ui/calendar.tsx",
+  "filename": "calendar.tsx",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "9e9c3f2bc2d3",
+      "label": "calendar.tsx",
+      "path": "components/ui/calendar.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "react-day-picker",
+        "lucide-react",
+        "react",
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:25:15"
+}

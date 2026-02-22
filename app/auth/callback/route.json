@@ -1,0 +1,224 @@
+{
+  "file_path": "app/auth/callback/route.ts",
+  "filename": "route.ts",
+  "total_functions": 4,
+  "functions": [
+    {
+      "name": "GET",
+      "type": "function",
+      "file_path": "app/auth/callback/route.ts",
+      "line_start": 4,
+      "parameters": [
+        {
+          "name": "request: Request",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function GET",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/auth/callback/route.ts",
+          "line_number": 4,
+          "context": "onse } from \"next/server\";\n\nexport async function GET(request: Request) {\n\tconst { searchParams, origin"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/api/proxy-image/route.ts",
+          "line_number": 4,
+          "context": "onse } from \"next/server\";\n\nexport async function GET(request: NextRequest) {\n\tconst searchParams = requ"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/api/instagram/insights/route.ts",
+          "line_number": 3,
+          "context": "onse } from \"next/server\";\n\nexport async function GET(request: NextRequest) {\n\tconst { searchParams } ="
+        }
+      ]
+    },
+    {
+      "name": "GET",
+      "type": "function",
+      "file_path": "app/auth/callback/route.ts",
+      "line_start": 23,
+      "parameters": [
+        {
+          "name": "request: NextRequest",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function GET",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/auth/callback/route.ts",
+          "line_number": 4,
+          "context": "onse } from \"next/server\";\n\nexport async function GET(request: Request) {\n\tconst { searchParams, origin"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/api/proxy-image/route.ts",
+          "line_number": 4,
+          "context": "onse } from \"next/server\";\n\nexport async function GET(request: NextRequest) {\n\tconst searchParams = requ"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/api/instagram/insights/route.ts",
+          "line_number": 3,
+          "context": "onse } from \"next/server\";\n\nexport async function GET(request: NextRequest) {\n\tconst { searchParams } ="
+        }
+      ]
+    },
+    {
+      "name": "POST",
+      "type": "function",
+      "file_path": "app/auth/callback/route.ts",
+      "line_start": 91,
+      "parameters": [
+        {
+          "name": "request: NextRequest",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function POST",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/api/auth/set-cookie/route.ts",
+          "line_number": 4,
+          "context": "onse } from \"next/server\";\n\nexport async function POST(request: NextRequest) {\n\tconst response = NextResp"
+        }
+      ]
+    },
+    {
+      "name": "GET",
+      "type": "function",
+      "file_path": "app/auth/callback/route.ts",
+      "line_start": 118,
+      "parameters": [
+        {
+          "name": "request: NextRequest",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function GET",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/auth/callback/route.ts",
+          "line_number": 4,
+          "context": "onse } from \"next/server\";\n\nexport async function GET(request: Request) {\n\tconst { searchParams, origin"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/api/proxy-image/route.ts",
+          "line_number": 4,
+          "context": "onse } from \"next/server\";\n\nexport async function GET(request: NextRequest) {\n\tconst searchParams = requ"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/api/instagram/insights/route.ts",
+          "line_number": 3,
+          "context": "onse } from \"next/server\";\n\nexport async function GET(request: NextRequest) {\n\tconst { searchParams } ="
+        }
+      ]
+    }
+  ],
+  "graph": {
+    "node": {
+      "id": "fe7a0c3be201",
+      "label": "route.ts",
+      "path": "app/auth/callback/route.ts",
+      "type": "file",
+      "isHub": true,
+      "metrics": {
+        "functions": 4,
+        "references": 10,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "app/auth/callback",
+      "centrality": 10,
+      "size": 30
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "@supabase",
+        "next",
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": [
+      {
+        "source": "9cf60094e0dc",
+        "target": "fe7a0c3be201",
+        "type": "function_call",
+        "weight": 2,
+        "function": "GET"
+      },
+      {
+        "source": "6a5ee52fefb7",
+        "target": "fe7a0c3be201",
+        "type": "function_call",
+        "weight": 2,
+        "function": "GET"
+      },
+      {
+        "source": "eec57021b90d",
+        "target": "fe7a0c3be201",
+        "type": "function_call",
+        "weight": 2,
+        "function": "GET"
+      },
+      {
+        "source": "9cf60094e0dc",
+        "target": "fe7a0c3be201",
+        "type": "function_call",
+        "weight": 2,
+        "function": "GET"
+      },
+      {
+        "source": "6a5ee52fefb7",
+        "target": "fe7a0c3be201",
+        "type": "function_call",
+        "weight": 2,
+        "function": "GET"
+      },
+      {
+        "source": "eec57021b90d",
+        "target": "fe7a0c3be201",
+        "type": "function_call",
+        "weight": 2,
+        "function": "GET"
+      },
+      {
+        "source": "4ee69b614e5d",
+        "target": "fe7a0c3be201",
+        "type": "function_call",
+        "weight": 2,
+        "function": "POST"
+      },
+      {
+        "source": "9cf60094e0dc",
+        "target": "fe7a0c3be201",
+        "type": "function_call",
+        "weight": 2,
+        "function": "GET"
+      },
+      {
+        "source": "6a5ee52fefb7",
+        "target": "fe7a0c3be201",
+        "type": "function_call",
+        "weight": 2,
+        "function": "GET"
+      },
+      {
+        "source": "eec57021b90d",
+        "target": "fe7a0c3be201",
+        "type": "function_call",
+        "weight": 2,
+        "function": "GET"
+      }
+    ]
+  },
+  "generated_at": "2026-02-22 21:43:05"
+}

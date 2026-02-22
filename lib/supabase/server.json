@@ -1,0 +1,37 @@
+{
+  "file_path": "lib/supabase/server.ts",
+  "filename": "server.ts",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "a308e557889d",
+      "label": "server.ts",
+      "path": "lib/supabase/server.ts",
+      "type": "util",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "lib/supabase",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "@supabase",
+        "next"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:44:17"
+}

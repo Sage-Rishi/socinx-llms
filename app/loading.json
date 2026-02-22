@@ -1,0 +1,37 @@
+{
+  "file_path": "app/loading.tsx",
+  "filename": "loading.tsx",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "598421bcabcc",
+      "label": "loading.tsx",
+      "path": "app/loading.tsx",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "app",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "lucide-react",
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:39:11"
+}

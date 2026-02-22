@@ -1,0 +1,36 @@
+{
+  "file_path": "hooks/use-mobile.ts",
+  "filename": "use-mobile.ts",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "37d30a310adb",
+      "label": "use-mobile.ts",
+      "path": "hooks/use-mobile.ts",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "hooks",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "react"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:48:21"
+}

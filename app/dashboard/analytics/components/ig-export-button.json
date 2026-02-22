@@ -1,0 +1,113 @@
+{
+  "file_path": "app/dashboard/analytics/components/ig-export-button.tsx",
+  "filename": "ig-export-button.tsx",
+  "total_functions": 2,
+  "functions": [
+    {
+      "name": "handleExport",
+      "type": "function",
+      "file_path": "app/dashboard/analytics/components/ig-export-button.tsx",
+      "line_start": 33,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleExport",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/dashboard/analytics/components/ig-export-button.tsx",
+          "line_number": 59,
+          "context": "<Button\n\t\t\t\tvariant=\"outline\"\n\t\t\t\tonClick={() => handleExport()}\n\t\t\t\tdisabled={isExporting}\n\t\t\t>\n\t\t\t\t<Download c"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/dashboard/analytics/components/ig-export-button.tsx",
+          "line_number": 59,
+          "context": "<Button\n\t\t\t\tvariant=\"outline\"\n\t\t\t\tonClick={() => handleExport()}\n\t\t\t\tdisabled={isExporting}\n\t\t\t>\n\t\t\t\t<Download c"
+        }
+      ]
+    },
+    {
+      "name": "handleExport",
+      "type": "function",
+      "file_path": "app/dashboard/analytics/components/ig-export-button.tsx",
+      "line_start": 215,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleExport",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/dashboard/analytics/components/ig-export-button.tsx",
+          "line_number": 59,
+          "context": "<Button\n\t\t\t\tvariant=\"outline\"\n\t\t\t\tonClick={() => handleExport()}\n\t\t\t\tdisabled={isExporting}\n\t\t\t>\n\t\t\t\t<Download c"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/dashboard/analytics/components/ig-export-button.tsx",
+          "line_number": 59,
+          "context": "<Button\n\t\t\t\tvariant=\"outline\"\n\t\t\t\tonClick={() => handleExport()}\n\t\t\t\tdisabled={isExporting}\n\t\t\t>\n\t\t\t\t<Download c"
+        }
+      ]
+    }
+  ],
+  "graph": {
+    "node": {
+      "id": "6e21352130e7",
+      "label": "ig-export-button.tsx",
+      "path": "app/dashboard/analytics/components/ig-export-button.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 2,
+        "references": 4,
+        "dependencies": 2,
+        "external_packages": 3
+      },
+      "group": "app/dashboard/analytics/components",
+      "centrality": 4,
+      "size": 18
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [
+        "../actions/fetch-insights",
+        "../actions/fetch-insights"
+      ],
+      "external_packages": [
+        "react",
+        "lucide-react",
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": [
+      {
+        "source": "dd2f571137a4",
+        "target": "6e21352130e7",
+        "type": "function_call",
+        "weight": 2,
+        "function": "handleExport"
+      },
+      {
+        "source": "dd2f571137a4",
+        "target": "6e21352130e7",
+        "type": "function_call",
+        "weight": 2,
+        "function": "handleExport"
+      },
+      {
+        "source": "dd2f571137a4",
+        "target": "6e21352130e7",
+        "type": "function_call",
+        "weight": 2,
+        "function": "handleExport"
+      },
+      {
+        "source": "dd2f571137a4",
+        "target": "6e21352130e7",
+        "type": "function_call",
+        "weight": 2,
+        "function": "handleExport"
+      }
+    ]
+  },
+  "generated_at": "2026-02-22 21:36:59"
+}

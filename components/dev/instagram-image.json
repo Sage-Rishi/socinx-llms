@@ -1,0 +1,850 @@
+{
+  "file_path": "components/dev/instagram-image.tsx",
+  "filename": "instagram-image.tsx",
+  "total_functions": 20,
+  "functions": [
+    {
+      "name": "handleError",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 35,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleError",
+      "references": []
+    },
+    {
+      "name": "handleLoad",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 51,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleLoad",
+      "references": []
+    },
+    {
+      "name": "getImageSrc",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 57,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function getImageSrc",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        }
+      ]
+    },
+    {
+      "name": "FallbackImage",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 65,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function FallbackImage",
+      "references": []
+    },
+    {
+      "name": "handleError",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 154,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleError",
+      "references": []
+    },
+    {
+      "name": "handleLoad",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 170,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleLoad",
+      "references": []
+    },
+    {
+      "name": "getImageSrc",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 176,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function getImageSrc",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        }
+      ]
+    },
+    {
+      "name": "FallbackImage",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 184,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function FallbackImage",
+      "references": []
+    },
+    {
+      "name": "handleError",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 273,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleError",
+      "references": []
+    },
+    {
+      "name": "handleLoad",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 289,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleLoad",
+      "references": []
+    },
+    {
+      "name": "getImageSrc",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 295,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function getImageSrc",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        }
+      ]
+    },
+    {
+      "name": "FallbackImage",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 303,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function FallbackImage",
+      "references": []
+    },
+    {
+      "name": "handleError",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 392,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleError",
+      "references": []
+    },
+    {
+      "name": "handleLoad",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 408,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleLoad",
+      "references": []
+    },
+    {
+      "name": "getImageSrc",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 414,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function getImageSrc",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        }
+      ]
+    },
+    {
+      "name": "FallbackImage",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 422,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function FallbackImage",
+      "references": []
+    },
+    {
+      "name": "handleError",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 511,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleError",
+      "references": []
+    },
+    {
+      "name": "handleLoad",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 527,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleLoad",
+      "references": []
+    },
+    {
+      "name": "getImageSrc",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 533,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function getImageSrc",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 79,
+          "context": "<AvatarImage\n\t\t\t\t\tsrc={hasError ? undefined : getImageSrc()}\n\t\t\t\t\talt={alt}\n\t\t\t\t\tonError={handleError}"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/components/dev/instagram-image.tsx",
+          "line_number": 104,
+          "context": "width, height }}\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Image\n\t\t\t\tsrc={getImageSrc()}\n\t\t\t\talt={alt}\n\t\t\t\twidth={width}\n\t\t\t\theight={hei"
+        }
+      ]
+    },
+    {
+      "name": "FallbackImage",
+      "type": "function",
+      "file_path": "components/dev/instagram-image.tsx",
+      "line_start": 541,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function FallbackImage",
+      "references": []
+    }
+  ],
+  "graph": {
+    "node": {
+      "id": "6aeb7c3364b2",
+      "label": "instagram-image.tsx",
+      "path": "components/dev/instagram-image.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 20,
+        "references": 50,
+        "dependencies": 5,
+        "external_packages": 2
+      },
+      "group": "components/dev",
+      "centrality": 50,
+      "size": 50
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [
+        "../ui/avatar",
+        "../ui/avatar",
+        "../ui/avatar",
+        "../ui/avatar",
+        "../ui/avatar"
+      ],
+      "external_packages": [
+        "next",
+        "react"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": [
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      },
+      {
+        "source": "f18a39384d64",
+        "target": "6aeb7c3364b2",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getImageSrc"
+      }
+    ]
+  },
+  "generated_at": "2026-02-22 21:38:15"
+}

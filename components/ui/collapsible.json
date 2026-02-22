@@ -1,0 +1,36 @@
+{
+  "file_path": "components/ui/collapsible.tsx",
+  "filename": "collapsible.tsx",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "f4892e35de87",
+      "label": "collapsible.tsx",
+      "path": "components/ui/collapsible.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "@radix-ui"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:26:37"
+}

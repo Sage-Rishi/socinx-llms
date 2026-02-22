@@ -1,0 +1,38 @@
+{
+  "file_path": "lib/get-user-session.ts",
+  "filename": "get-user-session.ts",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "7e5503dbe300",
+      "label": "get-user-session.ts",
+      "path": "lib/get-user-session.ts",
+      "type": "util",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 3,
+        "external_packages": 0
+      },
+      "group": "lib",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [
+        "./supabase/server",
+        "./supabase/server",
+        "./supabase/server"
+      ],
+      "external_packages": [],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:36:31"
+}

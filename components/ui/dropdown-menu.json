@@ -1,0 +1,39 @@
+{
+  "file_path": "components/ui/dropdown-menu.tsx",
+  "filename": "dropdown-menu.tsx",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "7461f7458c0f",
+      "label": "dropdown-menu.tsx",
+      "path": "components/ui/dropdown-menu.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "@radix-ui",
+        "lucide-react",
+        "react",
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:35:46"
+}

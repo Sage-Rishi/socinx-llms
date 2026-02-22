@@ -1,0 +1,39 @@
+{
+  "file_path": "components/ui/checkbox.tsx",
+  "filename": "checkbox.tsx",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "7a7a0e792e6b",
+      "label": "checkbox.tsx",
+      "path": "components/ui/checkbox.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "@radix-ui",
+        "lucide-react",
+        "react",
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:26:08"
+}

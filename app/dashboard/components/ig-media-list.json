@@ -1,0 +1,36 @@
+{
+  "file_path": "app/dashboard/analytics/components/ig-media-list.tsx",
+  "filename": "ig-media-list.tsx",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "20f7f911efb1",
+      "label": "ig-media-list.tsx",
+      "path": "app/dashboard/analytics/components/ig-media-list.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "app/dashboard/analytics/components",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:37:14"
+}

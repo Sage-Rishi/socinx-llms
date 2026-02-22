@@ -1,0 +1,1859 @@
+{
+  "nodes": [
+    {
+      "id": "aa74e708f79c",
+      "label": "accordion.tsx",
+      "path": "components/ui/accordion.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "8cc833cb3a37",
+      "label": "alert-dialog.tsx",
+      "path": "components/ui/alert-dialog.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "1604de9cd9b0",
+      "label": "alert.tsx",
+      "path": "components/ui/alert.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 42,
+        "references": 1764,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 1764,
+      "size": 50
+    },
+    {
+      "id": "3c2618082760",
+      "label": "app-footer.tsx",
+      "path": "components/dev/app-footer.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "components/dev",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "fe972b9a0732",
+      "label": "app-header.tsx",
+      "path": "components/dev/app-header.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 0
+      },
+      "group": "components/dev",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "70df3a3cb863",
+      "label": "app-sidebar.tsx",
+      "path": "app/dashboard/components/app-sidebar.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 10,
+        "references": 25,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "app/dashboard/components",
+      "centrality": 25,
+      "size": 50
+    },
+    {
+      "id": "c7b07df42dfa",
+      "label": "aspect-ratio.tsx",
+      "path": "components/ui/aspect-ratio.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "a828e502a6ce",
+      "label": "avatar.tsx",
+      "path": "components/ui/avatar.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "0cb6ad494a42",
+      "label": "badge.tsx",
+      "path": "components/ui/badge.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "ab1c51c309aa",
+      "label": "breadcrumb.tsx",
+      "path": "components/ui/breadcrumb.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 168,
+        "references": 7056,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 7056,
+      "size": 50
+    },
+    {
+      "id": "e5a1d716a54b",
+      "label": "button.tsx",
+      "path": "components/ui/button.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "9e9c3f2bc2d3",
+      "label": "calendar.tsx",
+      "path": "components/ui/calendar.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "24eb2b8cea6e",
+      "label": "card.tsx",
+      "path": "components/ui/card.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 294,
+        "references": 12348,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "components/ui",
+      "centrality": 12348,
+      "size": 50
+    },
+    {
+      "id": "17e221dadc83",
+      "label": "carousel.tsx",
+      "path": "components/ui/carousel.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "7a7a0e792e6b",
+      "label": "checkbox.tsx",
+      "path": "components/ui/checkbox.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "6abbe435826e",
+      "label": "client.ts",
+      "path": "lib/supabase/client.ts",
+      "type": "util",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "lib/supabase",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "f4892e35de87",
+      "label": "collapsible.tsx",
+      "path": "components/ui/collapsible.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "1cc8a4af9dcb",
+      "label": "command.tsx",
+      "path": "components/ui/command.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "b66de5d11405",
+      "label": "connected_accounts.tsx",
+      "path": "app/api/supabase/connected_accounts.tsx",
+      "type": "api",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "app/api/supabase",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "ae0733facced",
+      "label": "context-menu.tsx",
+      "path": "components/ui/context-menu.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "3648cb2d6ab5",
+      "label": "copy-button.tsx",
+      "path": "components/dev/copy-button.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 5,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/dev",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "decf05a68244",
+      "label": "dialog.tsx",
+      "path": "components/ui/dialog.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 84,
+        "references": 3528,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 3528,
+      "size": 50
+    },
+    {
+      "id": "8808103600d6",
+      "label": "drawer.tsx",
+      "path": "components/ui/drawer.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 126,
+        "references": 8820,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 8820,
+      "size": 50
+    },
+    {
+      "id": "7461f7458c0f",
+      "label": "dropdown-menu.tsx",
+      "path": "components/ui/dropdown-menu.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "3b66618758f9",
+      "label": "fetch-insights.ts",
+      "path": "app/dashboard/analytics/actions/fetch-insights.ts",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "app/dashboard/analytics/actions",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "fcc87c4fc961",
+      "label": "form.tsx",
+      "path": "components/ui/form.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 210,
+        "references": 14112,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 14112,
+      "size": 50
+    },
+    {
+      "id": "7e5503dbe300",
+      "label": "get-user-session.ts",
+      "path": "lib/get-user-session.ts",
+      "type": "util",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 3,
+        "external_packages": 0
+      },
+      "group": "lib",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "6bfff7095f8b",
+      "label": "hover-card.tsx",
+      "path": "components/ui/hover-card.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "6e21352130e7",
+      "label": "ig-export-button.tsx",
+      "path": "app/dashboard/analytics/components/ig-export-button.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 2,
+        "references": 4,
+        "dependencies": 2,
+        "external_packages": 3
+      },
+      "group": "app/dashboard/analytics/components",
+      "centrality": 4,
+      "size": 18
+    },
+    {
+      "id": "20f7f911efb1",
+      "label": "ig-media-list.tsx",
+      "path": "app/dashboard/analytics/components/ig-media-list.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "app/dashboard/analytics/components",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "1b123b44f736",
+      "label": "input-otp.tsx",
+      "path": "components/ui/input-otp.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 84,
+        "references": 3528,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 3528,
+      "size": 50
+    },
+    {
+      "id": "a44764ec8954",
+      "label": "input.tsx",
+      "path": "components/ui/input.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 42,
+        "references": 1764,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "components/ui",
+      "centrality": 1764,
+      "size": 50
+    },
+    {
+      "id": "8572fa112caa",
+      "label": "instagram-api.ts",
+      "path": "api/instagram/instagram-api.ts",
+      "type": "api",
+      "isHub": true,
+      "metrics": {
+        "functions": 7,
+        "references": 22,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "api/instagram",
+      "centrality": 22,
+      "size": 50
+    },
+    {
+      "id": "6aeb7c3364b2",
+      "label": "instagram-image.tsx",
+      "path": "components/dev/instagram-image.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 20,
+        "references": 50,
+        "dependencies": 5,
+        "external_packages": 2
+      },
+      "group": "components/dev",
+      "centrality": 50,
+      "size": 50
+    },
+    {
+      "id": "cdc767f9fb51",
+      "label": "label.tsx",
+      "path": "components/ui/label.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "359ed971d31a",
+      "label": "layout.tsx",
+      "path": "app/layout.tsx",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "app",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "9bad53f2cd3b",
+      "label": "link-accounts-button.tsx",
+      "path": "app/dashboard/components/link-accounts-button.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 5,
+        "references": 25,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "app/dashboard/components",
+      "centrality": 25,
+      "size": 50
+    },
+    {
+      "id": "598421bcabcc",
+      "label": "loading.tsx",
+      "path": "app/loading.tsx",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "app",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "8ed349b3d762",
+      "label": "login-form.tsx",
+      "path": "app/auth/components/login-form.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 1,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "app/auth/components",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "1aba922f6e4b",
+      "label": "middleware.ts",
+      "path": "middleware.ts",
+      "type": "file",
+      "isHub": true,
+      "metrics": {
+        "functions": 3,
+        "references": 9,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": ".",
+      "centrality": 9,
+      "size": 28
+    },
+    {
+      "id": "8332bdb743b2",
+      "label": "mode-toggle.tsx",
+      "path": "components/dev/mode-toggle.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/dev",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "5c220e86490a",
+      "label": "nav-components.tsx",
+      "path": "app/dashboard/components/nav-components.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "app/dashboard/components",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "ced11743d78b",
+      "label": "nav-user.tsx",
+      "path": "app/dashboard/components/nav-user.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "app/dashboard/components",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "b3b629bca664",
+      "label": "next-env.d.ts",
+      "path": "next-env.d.ts",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 0
+      },
+      "group": ".",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "569737771880",
+      "label": "next.config.ts",
+      "path": "next.config.ts",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 0
+      },
+      "group": ".",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "9dce7b85efcd",
+      "label": "page.tsx",
+      "path": "app/page.tsx",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "app",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "88915537791c",
+      "label": "pagination.tsx",
+      "path": "components/ui/pagination.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 84,
+        "references": 3528,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 3528,
+      "size": 50
+    },
+    {
+      "id": "f5620fdf51a8",
+      "label": "popover.tsx",
+      "path": "components/ui/popover.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "117b92bcbd48",
+      "label": "postcss.config.mjs",
+      "path": "postcss.config.mjs",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 0
+      },
+      "group": ".",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "bedfad4d8989",
+      "label": "progress.tsx",
+      "path": "components/ui/progress.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "d40e7932672f",
+      "label": "radio-group.tsx",
+      "path": "components/ui/radio-group.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "fe7a0c3be201",
+      "label": "route.ts",
+      "path": "app/auth/callback/route.ts",
+      "type": "file",
+      "isHub": true,
+      "metrics": {
+        "functions": 4,
+        "references": 10,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "app/auth/callback",
+      "centrality": 10,
+      "size": 30
+    },
+    {
+      "id": "a318a17742f5",
+      "label": "routes.ts",
+      "path": "lib/routes.ts",
+      "type": "util",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 0
+      },
+      "group": "lib",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "ce902df69c61",
+      "label": "scroll-area.tsx",
+      "path": "components/ui/scroll-area.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "cf416b56ab56",
+      "label": "select.tsx",
+      "path": "components/ui/select.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "ea0c47cdc202",
+      "label": "separator.tsx",
+      "path": "components/ui/separator.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "a308e557889d",
+      "label": "server.ts",
+      "path": "lib/supabase/server.ts",
+      "type": "util",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "lib/supabase",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "499f1548d7f7",
+      "label": "sheet.tsx",
+      "path": "components/ui/sheet.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 126,
+        "references": 5292,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 5292,
+      "size": 50
+    },
+    {
+      "id": "8d7fd3daf353",
+      "label": "sidebar.tsx",
+      "path": "components/ui/sidebar.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 5
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "ff17bbeb4854",
+      "label": "site-header.tsx",
+      "path": "app/dashboard/components/site-header.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "app/dashboard/components",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "5ec0d966b0c6",
+      "label": "skeleton.tsx",
+      "path": "components/ui/skeleton.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 42,
+        "references": 1764,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "components/ui",
+      "centrality": 1764,
+      "size": 50
+    },
+    {
+      "id": "c6b0bd739a5b",
+      "label": "slider.tsx",
+      "path": "components/ui/slider.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "df963d8fa5a2",
+      "label": "sonner.tsx",
+      "path": "components/ui/sonner.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 42,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "538ded1e8ab8",
+      "label": "switch.tsx",
+      "path": "components/ui/switch.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "1cd992bd03f9",
+      "label": "table.tsx",
+      "path": "components/ui/table.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 294,
+        "references": 12348,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "components/ui",
+      "centrality": 12348,
+      "size": 50
+    },
+    {
+      "id": "bfdb574718af",
+      "label": "tabs.tsx",
+      "path": "components/ui/tabs.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "43e34890536d",
+      "label": "textarea.tsx",
+      "path": "components/ui/textarea.tsx",
+      "type": "component",
+      "isHub": true,
+      "metrics": {
+        "functions": 42,
+        "references": 1764,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "components/ui",
+      "centrality": 1764,
+      "size": 50
+    },
+    {
+      "id": "c1cbfcb267b6",
+      "label": "theme-provider.tsx",
+      "path": "components/theme-provider.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "components",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "e7dec1e36abf",
+      "label": "toggle-group.tsx",
+      "path": "components/ui/toggle-group.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "7addf8d05a68",
+      "label": "toggle.tsx",
+      "path": "components/ui/toggle.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "ddfd28c788ed",
+      "label": "token-encryption.tsx",
+      "path": "lib/token-encryption.tsx",
+      "type": "util",
+      "isHub": true,
+      "metrics": {
+        "functions": 3,
+        "references": 8,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "lib",
+      "centrality": 8,
+      "size": 26
+    },
+    {
+      "id": "ea44a19260ea",
+      "label": "tooltip.tsx",
+      "path": "components/ui/tooltip.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "37d30a310adb",
+      "label": "use-mobile.ts",
+      "path": "hooks/use-mobile.ts",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "hooks",
+      "centrality": 0,
+      "size": 10
+    },
+    {
+      "id": "37a775e32e4a",
+      "label": "utils.ts",
+      "path": "lib/utils.ts",
+      "type": "util",
+      "isHub": true,
+      "metrics": {
+        "functions": 3,
+        "references": 25743,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "lib",
+      "centrality": 25743,
+      "size": 50
+    }
+  ],
+  "edges": [
+    {
+      "source": "79cd26f8bfef",
+      "target": "1604de9cd9b0",
+      "type": "function_call",
+      "weight": 2,
+      "function": "AlertTitle"
+    },
+    {
+      "source": "78b36a7b4e70",
+      "target": "70df3a3cb863",
+      "type": "function_call",
+      "weight": 2,
+      "function": "fetchUser"
+    },
+    {
+      "source": "8a7d0117c5a1",
+      "target": "ab1c51c309aa",
+      "type": "function_call",
+      "weight": 2,
+      "function": "Breadcrumb"
+    },
+    {
+      "source": "a0bd86ead164",
+      "target": "24eb2b8cea6e",
+      "type": "function_call",
+      "weight": 2,
+      "function": "Card"
+    },
+    {
+      "source": "171d0c03c231",
+      "target": "decf05a68244",
+      "type": "function_call",
+      "weight": 2,
+      "function": "DialogHeader"
+    },
+    {
+      "source": "95b76ccad6d5",
+      "target": "8808103600d6",
+      "type": "function_call",
+      "weight": 2,
+      "function": "DrawerHeader"
+    },
+    {
+      "source": "fc50550afac0",
+      "target": "fcc87c4fc961",
+      "type": "function_call",
+      "weight": 2,
+      "function": "useFormField"
+    },
+    {
+      "source": "dd2f571137a4",
+      "target": "6e21352130e7",
+      "type": "function_call",
+      "weight": 2,
+      "function": "handleExport"
+    },
+    {
+      "source": "a8c4720d369e",
+      "target": "1b123b44f736",
+      "type": "function_call",
+      "weight": 2,
+      "function": "InputOTPGroup"
+    },
+    {
+      "source": "41e9d6673b9e",
+      "target": "a44764ec8954",
+      "type": "function_call",
+      "weight": 2,
+      "function": "Input"
+    },
+    {
+      "source": "78ab69172a4b",
+      "target": "8572fa112caa",
+      "type": "function_call",
+      "weight": 2,
+      "function": "exchangeAuthCodeForShortLivedToken"
+    },
+    {
+      "source": "c55461bd4e14",
+      "target": "8572fa112caa",
+      "type": "function_call",
+      "weight": 2,
+      "function": "exchangeAuthCodeForShortLivedToken"
+    },
+    {
+      "source": "5ab759aeffd2",
+      "target": "8572fa112caa",
+      "type": "function_call",
+      "weight": 2,
+      "function": "getInstagramPosts"
+    },
+    {
+      "source": "f18a39384d64",
+      "target": "6aeb7c3364b2",
+      "type": "function_call",
+      "weight": 2,
+      "function": "getImageSrc"
+    },
+    {
+      "source": "c62812d886ba",
+      "target": "9bad53f2cd3b",
+      "type": "function_call",
+      "weight": 2,
+      "function": "handleInstagramConnect"
+    },
+    {
+      "source": "de7609602410",
+      "target": "1aba922f6e4b",
+      "type": "function_call",
+      "weight": 2,
+      "function": "middleware"
+    },
+    {
+      "source": "ead95ece5421",
+      "target": "88915537791c",
+      "type": "function_call",
+      "weight": 2,
+      "function": "Pagination"
+    },
+    {
+      "source": "9cf60094e0dc",
+      "target": "fe7a0c3be201",
+      "type": "function_call",
+      "weight": 2,
+      "function": "GET"
+    },
+    {
+      "source": "6a5ee52fefb7",
+      "target": "fe7a0c3be201",
+      "type": "function_call",
+      "weight": 2,
+      "function": "GET"
+    },
+    {
+      "source": "eec57021b90d",
+      "target": "fe7a0c3be201",
+      "type": "function_call",
+      "weight": 2,
+      "function": "GET"
+    },
+    {
+      "source": "4ee69b614e5d",
+      "target": "fe7a0c3be201",
+      "type": "function_call",
+      "weight": 2,
+      "function": "POST"
+    },
+    {
+      "source": "85a57a150cb7",
+      "target": "499f1548d7f7",
+      "type": "function_call",
+      "weight": 2,
+      "function": "Sheet"
+    },
+    {
+      "source": "b40e7032386f",
+      "target": "5ec0d966b0c6",
+      "type": "function_call",
+      "weight": 2,
+      "function": "Skeleton"
+    },
+    {
+      "source": "57635e3cc502",
+      "target": "1cd992bd03f9",
+      "type": "function_call",
+      "weight": 2,
+      "function": "Table"
+    },
+    {
+      "source": "528931f79667",
+      "target": "43e34890536d",
+      "type": "function_call",
+      "weight": 2,
+      "function": "Textarea"
+    },
+    {
+      "source": "a579490ab99f",
+      "target": "ddfd28c788ed",
+      "type": "function_call",
+      "weight": 2,
+      "function": "encryptToken"
+    },
+    {
+      "source": "6928d3d33ec1",
+      "target": "ddfd28c788ed",
+      "type": "function_call",
+      "weight": 2,
+      "function": "encryptToken"
+    },
+    {
+      "source": "eec57021b90d",
+      "target": "ddfd28c788ed",
+      "type": "function_call",
+      "weight": 2,
+      "function": "decryptToken"
+    },
+    {
+      "source": "c55461bd4e14",
+      "target": "ddfd28c788ed",
+      "type": "function_call",
+      "weight": 2,
+      "function": "decryptToken"
+    },
+    {
+      "source": "88811219fd46",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "ee766b4dd706",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "ed4d85330484",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "bb612486be84",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "79cd26f8bfef",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "224c8b541eb9",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "e51762033e24",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "8a7d0117c5a1",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "69b94d9dea53",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "de8c6fcf6e8b",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "a0bd86ead164",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "a0d64be64766",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "05db2188e987",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "e9e18b1b2e16",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "e21589d76da8",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "171d0c03c231",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "95b76ccad6d5",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "1410b3f4043d",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "fc50550afac0",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "c10a2056032b",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "a8c4720d369e",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "41e9d6673b9e",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "bd5c6af61ef1",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "ead95ece5421",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "541e655b952c",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "629f47d47b1c",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "6b1192e5c705",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "1bd817bebc67",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "64c1d199a0b6",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "513ef05729ba",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "85a57a150cb7",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "b72a1612b2fc",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "b40e7032386f",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "dbffb4f45a9b",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "4b75c0c9b36b",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "57635e3cc502",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "0fba281f84f7",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "528931f79667",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "7df3dabc4cf4",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "ff068b74f24e",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "54c5c6f8bfee",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    },
+    {
+      "source": "3d79de67724b",
+      "target": "37a775e32e4a",
+      "type": "function_call",
+      "weight": 2,
+      "function": "cn"
+    }
+  ],
+  "clusters": {
+    "components/ui": {
+      "id": "f0b8b2da",
+      "name": "components/ui",
+      "files": [
+        "components/ui/accordion.tsx",
+        "components/ui/alert-dialog.tsx",
+        "components/ui/alert.tsx",
+        "components/ui/aspect-ratio.tsx",
+        "components/ui/avatar.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/breadcrumb.tsx",
+        "components/ui/button.tsx",
+        "components/ui/calendar.tsx",
+        "components/ui/card.tsx",
+        "components/ui/carousel.tsx",
+        "components/ui/checkbox.tsx",
+        "components/ui/collapsible.tsx",
+        "components/ui/command.tsx",
+        "components/ui/context-menu.tsx",
+        "components/ui/dialog.tsx",
+        "components/ui/drawer.tsx",
+        "components/ui/dropdown-menu.tsx",
+        "components/ui/form.tsx",
+        "components/ui/hover-card.tsx",
+        "components/ui/input-otp.tsx",
+        "components/ui/input.tsx",
+        "components/ui/label.tsx",
+        "components/ui/pagination.tsx",
+        "components/ui/popover.tsx",
+        "components/ui/progress.tsx",
+        "components/ui/radio-group.tsx",
+        "components/ui/scroll-area.tsx",
+        "components/ui/select.tsx",
+        "components/ui/separator.tsx",
+        "components/ui/sheet.tsx",
+        "components/ui/sidebar.tsx",
+        "components/ui/skeleton.tsx",
+        "components/ui/slider.tsx",
+        "components/ui/sonner.tsx",
+        "components/ui/switch.tsx",
+        "components/ui/table.tsx",
+        "components/ui/tabs.tsx",
+        "components/ui/textarea.tsx",
+        "components/ui/toggle-group.tsx",
+        "components/ui/toggle.tsx",
+        "components/ui/tooltip.tsx"
+      ]
+    },
+    "components/dev": {
+      "id": "a026c7e1",
+      "name": "components/dev",
+      "files": [
+        "components/dev/app-footer.tsx",
+        "components/dev/app-header.tsx",
+        "components/dev/copy-button.tsx",
+        "components/dev/instagram-image.tsx",
+        "components/dev/mode-toggle.tsx"
+      ]
+    },
+    "app/dashboard/components": {
+      "id": "d85bbe89",
+      "name": "app/dashboard/components",
+      "files": [
+        "app/dashboard/components/app-sidebar.tsx",
+        "app/dashboard/components/link-accounts-button.tsx",
+        "app/dashboard/components/nav-components.tsx",
+        "app/dashboard/components/nav-user.tsx",
+        "app/dashboard/components/site-header.tsx"
+      ]
+    },
+    "lib/supabase": {
+      "id": "c57519f2",
+      "name": "lib/supabase",
+      "files": [
+        "lib/supabase/client.ts",
+        "lib/supabase/server.ts"
+      ]
+    },
+    "app/api/supabase": {
+      "id": "1caf1b22",
+      "name": "app/api/supabase",
+      "files": [
+        "app/api/supabase/connected_accounts.tsx"
+      ]
+    },
+    "app/dashboard/analytics/actions": {
+      "id": "8f9439c1",
+      "name": "app/dashboard/analytics/actions",
+      "files": [
+        "app/dashboard/analytics/actions/fetch-insights.ts"
+      ]
+    },
+    "lib": {
+      "id": "e8acc63b",
+      "name": "lib",
+      "files": [
+        "lib/get-user-session.ts",
+        "lib/routes.ts",
+        "lib/token-encryption.tsx",
+        "lib/utils.ts"
+      ]
+    },
+    "app/dashboard/analytics/components": {
+      "id": "8d3c7935",
+      "name": "app/dashboard/analytics/components",
+      "files": [
+        "app/dashboard/analytics/components/ig-export-button.tsx",
+        "app/dashboard/analytics/components/ig-media-list.tsx"
+      ]
+    },
+    "api/instagram": {
+      "id": "678056d2",
+      "name": "api/instagram",
+      "files": [
+        "api/instagram/instagram-api.ts"
+      ]
+    },
+    "app": {
+      "id": "d2a57dc1",
+      "name": "app",
+      "files": [
+        "app/layout.tsx",
+        "app/loading.tsx",
+        "app/page.tsx"
+      ]
+    },
+    "app/auth/components": {
+      "id": "d61233c1",
+      "name": "app/auth/components",
+      "files": [
+        "app/auth/components/login-form.tsx"
+      ]
+    },
+    ".": {
+      "id": "5058f1af",
+      "name": ".",
+      "files": [
+        "middleware.ts",
+        "next-env.d.ts",
+        "next.config.ts",
+        "postcss.config.mjs"
+      ]
+    },
+    "app/auth/callback": {
+      "id": "1f037a12",
+      "name": "app/auth/callback",
+      "files": [
+        "app/auth/callback/route.ts"
+      ]
+    },
+    "components": {
+      "id": "4725dcf4",
+      "name": "components",
+      "files": [
+        "components/theme-provider.tsx"
+      ]
+    },
+    "hooks": {
+      "id": "4e819c83",
+      "name": "hooks",
+      "files": [
+        "hooks/use-mobile.ts"
+      ]
+    }
+  },
+  "metadata": {
+    "total_files": 74,
+    "total_connections": 71,
+    "total_clusters": 15,
+    "generated_at": "2026-02-22 21:22:03"
+  }
+}

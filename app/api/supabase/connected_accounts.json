@@ -1,0 +1,36 @@
+{
+  "file_path": "app/api/supabase/connected_accounts.tsx",
+  "filename": "connected_accounts.tsx",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "b66de5d11405",
+      "label": "connected_accounts.tsx",
+      "path": "app/api/supabase/connected_accounts.tsx",
+      "type": "api",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "app/api/supabase",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:27:12"
+}

@@ -1,0 +1,36 @@
+{
+  "file_path": "app/dashboard/analytics/actions/fetch-insights.ts",
+  "filename": "fetch-insights.ts",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "3b66618758f9",
+      "label": "fetch-insights.ts",
+      "path": "app/dashboard/analytics/actions/fetch-insights.ts",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "app/dashboard/analytics/actions",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:35:58"
+}

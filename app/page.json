@@ -1,0 +1,39 @@
+{
+  "file_path": "app/page.tsx",
+  "filename": "page.tsx",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "9dce7b85efcd",
+      "label": "page.tsx",
+      "path": "app/page.tsx",
+      "type": "file",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 4
+      },
+      "group": "app",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "react",
+        "next",
+        "lucide-react",
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:41:12"
+}

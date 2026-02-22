@@ -1,0 +1,40 @@
+{
+  "file_path": "components/ui/sidebar.tsx",
+  "filename": "sidebar.tsx",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "8d7fd3daf353",
+      "label": "sidebar.tsx",
+      "path": "components/ui/sidebar.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 5
+      },
+      "group": "components/ui",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "react",
+        "class-variance-authority",
+        "lucide-react",
+        "@radix-ui",
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:44:55"
+}

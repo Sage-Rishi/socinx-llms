@@ -1,0 +1,54 @@
+{
+  "file_path": "app/auth/components/login-form.tsx",
+  "filename": "login-form.tsx",
+  "total_functions": 1,
+  "functions": [
+    {
+      "name": "handleSubmit",
+      "type": "function",
+      "file_path": "app/auth/components/login-form.tsx",
+      "line_start": 23,
+      "parameters": [
+        {
+          "name": "event: React.FormEvent<HTMLFormElement>",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function handleSubmit",
+      "references": []
+    }
+  ],
+  "graph": {
+    "node": {
+      "id": "8ed349b3d762",
+      "label": "login-form.tsx",
+      "path": "app/auth/components/login-form.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 1,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "app/auth/components",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "react",
+        "sonner",
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:39:25"
+}

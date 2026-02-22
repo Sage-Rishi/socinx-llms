@@ -1,0 +1,426 @@
+{
+  "file_path": "api/instagram/instagram-api.ts",
+  "filename": "instagram-api.ts",
+  "total_functions": 7,
+  "functions": [
+    {
+      "name": "exchangeAuthCodeForShortLivedToken",
+      "type": "function",
+      "file_path": "api/instagram/instagram-api.ts",
+      "line_start": 4,
+      "parameters": [
+        {
+          "name": "authCode: string",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function exchangeAuthCodeForShortLivedToken",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/ig-auth-callback/page.tsx",
+          "line_number": 24,
+          "context": ")?.code as string;\n\tconst shortLivedToken = await exchangeAuthCodeForShortLivedToken(\n\t\tauthCode || \"\",\n\t);\n\tconst longAccessToken = aw"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/ig-auth-callback/page.tsx",
+          "line_number": 24,
+          "context": ")?.code as string;\n\tconst shortLivedToken = await exchangeAuthCodeForShortLivedToken(\n\t\tauthCode || \"\",\n\t);\n\tconst longAccessToken = aw"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/ig-auth-callback/page.tsx",
+          "line_number": 24,
+          "context": ")?.code as string;\n\tconst shortLivedToken = await exchangeAuthCodeForShortLivedToken(\n\t\tauthCode || \"\",\n\t);\n\tconst longAccessToken = aw"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 4,
+          "context": "ype AxiosResponse } from \"axios\";\n\nasync function exchangeAuthCodeForShortLivedToken(authCode: string) {\n\ttry {\n\t\tconst formBody = new"
+        }
+      ]
+    },
+    {
+      "name": "getInstagramLongAccessToken",
+      "type": "function",
+      "file_path": "api/instagram/instagram-api.ts",
+      "line_start": 34,
+      "parameters": [
+        {
+          "name": "shortLivedToken: string",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function getInstagramLongAccessToken",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/ig-auth-callback/page.tsx",
+          "line_number": 27,
+          "context": "uthCode || \"\",\n\t);\n\tconst longAccessToken = await getInstagramLongAccessToken(shortLivedToken);\n\tif (longAccessToken) {\n\t\ttry {"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/ig-auth-callback/page.tsx",
+          "line_number": 27,
+          "context": "uthCode || \"\",\n\t);\n\tconst longAccessToken = await getInstagramLongAccessToken(shortLivedToken);\n\tif (longAccessToken) {\n\t\ttry {"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/ig-auth-callback/page.tsx",
+          "line_number": 27,
+          "context": "uthCode || \"\",\n\t);\n\tconst longAccessToken = await getInstagramLongAccessToken(shortLivedToken);\n\tif (longAccessToken) {\n\t\ttry {"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 34,
+          "context": "r || \"Unknown error\"}`,\n\t\t);\n\t}\n}\n\nasync function getInstagramLongAccessToken(shortLivedToken: string) {\n\ttry {\n\t\tconst response"
+        }
+      ]
+    },
+    {
+      "name": "refreshInstagramLongAccessToken",
+      "type": "function",
+      "file_path": "api/instagram/instagram-api.ts",
+      "line_start": 54,
+      "parameters": [
+        {
+          "name": "accessToken: string",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function refreshInstagramLongAccessToken",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 54,
+          "context": "error || \"Unknown error\"}`);\n\t}\n}\n\nasync function refreshInstagramLongAccessToken(accessToken: string) {\n\tconst formBody = new FormD"
+        }
+      ]
+    },
+    {
+      "name": "getInstagramUserInfo",
+      "type": "function",
+      "file_path": "api/instagram/instagram-api.ts",
+      "line_start": 71,
+      "parameters": [
+        {
+          "name": "accessToken: string",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function getInstagramUserInfo",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/ig-auth-callback/page.tsx",
+          "line_number": 30,
+          "context": "gAccessToken) {\n\t\ttry {\n\t\t\tconst response = await getInstagramUserInfo(longAccessToken.access_token);\n\t\t\tif (response) {"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/ig-auth-callback/page.tsx",
+          "line_number": 30,
+          "context": "gAccessToken) {\n\t\ttry {\n\t\t\tconst response = await getInstagramUserInfo(longAccessToken.access_token);\n\t\t\tif (response) {"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/ig-auth-callback/page.tsx",
+          "line_number": 30,
+          "context": "gAccessToken) {\n\t\ttry {\n\t\t\tconst response = await getInstagramUserInfo(longAccessToken.access_token);\n\t\t\tif (response) {"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 71,
+          "context": "PI\");\n\t}\n\treturn response.data;\n}\n\nasync function getInstagramUserInfo(accessToken: string) {\n\tconst response: AxiosRespo"
+        }
+      ]
+    },
+    {
+      "name": "getInstagramPosts",
+      "type": "function",
+      "file_path": "api/instagram/instagram-api.ts",
+      "line_start": 90,
+      "parameters": [
+        {
+          "name": "accountId: string",
+          "type": "any"
+        },
+        {
+          "name": "accessToken: string",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function getInstagramPosts",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/dashboard/analytics/components/ig-media-list.tsx",
+          "line_number": 19,
+          "context": "d, encryptedToken }) => {\n\tconst postList = await getInstagramPosts(account_id, encryptedToken);\n\tif (!postList || pos"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/dashboard/analytics/components/ig-media-list.tsx",
+          "line_number": 19,
+          "context": "d, encryptedToken }) => {\n\tconst postList = await getInstagramPosts(account_id, encryptedToken);\n\tif (!postList || pos"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 90,
+          "context": "PI\");\n\t}\n\treturn response.data;\n}\n\nasync function getInstagramPosts(accountId: string, accessToken: string) {\n\tconst d"
+        }
+      ]
+    },
+    {
+      "name": "getInstagramMediaInsights",
+      "type": "function",
+      "file_path": "api/instagram/instagram-api.ts",
+      "line_start": 114,
+      "parameters": [
+        {
+          "name": "mediaId: string",
+          "type": "any"
+        },
+        {
+          "name": "accessToken: string",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function getInstagramMediaInsights",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 114,
+          "context": "}\n\treturn response.data.data;\n}\n\nasync function getInstagramMediaInsights(mediaId: string, accessToken: string) {\n\ttry {\n\t\tc"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 20,
+          "context": "}\n\treturn response.data.data;\n}\n\nasync function getInstagramMediaInsights(mediaId: string, accessToken: string) {\n\ttry {\n\t\tc"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 50,
+          "context": "ap(async (mediaId) => {\n\t\t\tconst insights = await getInstagramMediaInsights(mediaId, accessToken);\n\t\t\treturn { mediaId, insigh"
+        }
+      ]
+    },
+    {
+      "name": "getInstagramMediaInsights",
+      "type": "function",
+      "file_path": "api/instagram/instagram-api.ts",
+      "line_start": 140,
+      "parameters": [
+        {
+          "name": "mediaId: string",
+          "type": "any"
+        },
+        {
+          "name": "accessToken: string",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function getInstagramMediaInsights",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 114,
+          "context": "}\n\treturn response.data.data;\n}\n\nasync function getInstagramMediaInsights(mediaId: string, accessToken: string) {\n\ttry {\n\t\tc"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 20,
+          "context": "}\n\treturn response.data.data;\n}\n\nasync function getInstagramMediaInsights(mediaId: string, accessToken: string) {\n\ttry {\n\t\tc"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 50,
+          "context": "ap(async (mediaId) => {\n\t\t\tconst insights = await getInstagramMediaInsights(mediaId, accessToken);\n\t\t\treturn { mediaId, insigh"
+        }
+      ]
+    }
+  ],
+  "graph": {
+    "node": {
+      "id": "8572fa112caa",
+      "label": "instagram-api.ts",
+      "path": "api/instagram/instagram-api.ts",
+      "type": "api",
+      "isHub": true,
+      "metrics": {
+        "functions": 7,
+        "references": 22,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "api/instagram",
+      "centrality": 22,
+      "size": 50
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": [
+      {
+        "source": "78ab69172a4b",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "exchangeAuthCodeForShortLivedToken"
+      },
+      {
+        "source": "78ab69172a4b",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "exchangeAuthCodeForShortLivedToken"
+      },
+      {
+        "source": "78ab69172a4b",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "exchangeAuthCodeForShortLivedToken"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "exchangeAuthCodeForShortLivedToken"
+      },
+      {
+        "source": "78ab69172a4b",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramLongAccessToken"
+      },
+      {
+        "source": "78ab69172a4b",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramLongAccessToken"
+      },
+      {
+        "source": "78ab69172a4b",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramLongAccessToken"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramLongAccessToken"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "refreshInstagramLongAccessToken"
+      },
+      {
+        "source": "78ab69172a4b",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramUserInfo"
+      },
+      {
+        "source": "78ab69172a4b",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramUserInfo"
+      },
+      {
+        "source": "78ab69172a4b",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramUserInfo"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramUserInfo"
+      },
+      {
+        "source": "5ab759aeffd2",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramPosts"
+      },
+      {
+        "source": "5ab759aeffd2",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramPosts"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramPosts"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramMediaInsights"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramMediaInsights"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramMediaInsights"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramMediaInsights"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramMediaInsights"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "8572fa112caa",
+        "type": "function_call",
+        "weight": 2,
+        "function": "getInstagramMediaInsights"
+      }
+    ]
+  },
+  "generated_at": "2026-02-22 21:38:00"
+}

@@ -1,0 +1,37 @@
+{
+  "file_path": "components/theme-provider.tsx",
+  "filename": "theme-provider.tsx",
+  "total_functions": 0,
+  "functions": [],
+  "graph": {
+    "node": {
+      "id": "c1cbfcb267b6",
+      "label": "theme-provider.tsx",
+      "path": "components/theme-provider.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 0,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 2
+      },
+      "group": "components",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "next-themes",
+        "react"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:47:08"
+}

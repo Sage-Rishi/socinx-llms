@@ -1,0 +1,89 @@
+{
+  "file_path": "components/dev/copy-button.tsx",
+  "filename": "copy-button.tsx",
+  "total_functions": 5,
+  "functions": [
+    {
+      "name": "handleCopy",
+      "type": "function",
+      "file_path": "components/dev/copy-button.tsx",
+      "line_start": 12,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleCopy",
+      "references": []
+    },
+    {
+      "name": "handleCopy",
+      "type": "function",
+      "file_path": "components/dev/copy-button.tsx",
+      "line_start": 41,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleCopy",
+      "references": []
+    },
+    {
+      "name": "handleCopy",
+      "type": "function",
+      "file_path": "components/dev/copy-button.tsx",
+      "line_start": 70,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleCopy",
+      "references": []
+    },
+    {
+      "name": "handleCopy",
+      "type": "function",
+      "file_path": "components/dev/copy-button.tsx",
+      "line_start": 99,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleCopy",
+      "references": []
+    },
+    {
+      "name": "handleCopy",
+      "type": "function",
+      "file_path": "components/dev/copy-button.tsx",
+      "line_start": 128,
+      "parameters": [],
+      "return_type": "any",
+      "description": "Function handleCopy",
+      "references": []
+    }
+  ],
+  "graph": {
+    "node": {
+      "id": "3648cb2d6ab5",
+      "label": "copy-button.tsx",
+      "path": "components/dev/copy-button.tsx",
+      "type": "component",
+      "isHub": false,
+      "metrics": {
+        "functions": 5,
+        "references": 0,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": "components/dev",
+      "centrality": 0,
+      "size": 10
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "sonner",
+        "lucide-react",
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": []
+  },
+  "generated_at": "2026-02-22 21:34:43"
+}

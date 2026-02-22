@@ -1,0 +1,196 @@
+{
+  "file_path": "middleware.ts",
+  "filename": "middleware.ts",
+  "total_functions": 3,
+  "functions": [
+    {
+      "name": "middleware",
+      "type": "function",
+      "file_path": "middleware.ts",
+      "line_start": 5,
+      "parameters": [
+        {
+          "name": "request: NextRequest",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function middleware",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/middleware.ts",
+          "line_number": 5,
+          "context": "onse } from \"next/server\";\n\nexport async function middleware(request: NextRequest) {\n\tlet supabaseResponse = Ne"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/middleware.ts",
+          "line_number": 5,
+          "context": "onse } from \"next/server\";\n\nexport async function middleware(request: NextRequest) {\n\tlet supabaseResponse = Ne"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/middleware.ts",
+          "line_number": 5,
+          "context": "onse } from \"next/server\";\n\nexport async function middleware(request: NextRequest) {\n\tlet supabaseResponse = Ne"
+        }
+      ]
+    },
+    {
+      "name": "middleware",
+      "type": "function",
+      "file_path": "middleware.ts",
+      "line_start": 101,
+      "parameters": [
+        {
+          "name": "request: NextRequest",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function middleware",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/middleware.ts",
+          "line_number": 5,
+          "context": "onse } from \"next/server\";\n\nexport async function middleware(request: NextRequest) {\n\tlet supabaseResponse = Ne"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/middleware.ts",
+          "line_number": 5,
+          "context": "onse } from \"next/server\";\n\nexport async function middleware(request: NextRequest) {\n\tlet supabaseResponse = Ne"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/middleware.ts",
+          "line_number": 5,
+          "context": "onse } from \"next/server\";\n\nexport async function middleware(request: NextRequest) {\n\tlet supabaseResponse = Ne"
+        }
+      ]
+    },
+    {
+      "name": "middleware",
+      "type": "function",
+      "file_path": "middleware.ts",
+      "line_start": 197,
+      "parameters": [
+        {
+          "name": "request: NextRequest",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function middleware",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/middleware.ts",
+          "line_number": 5,
+          "context": "onse } from \"next/server\";\n\nexport async function middleware(request: NextRequest) {\n\tlet supabaseResponse = Ne"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/middleware.ts",
+          "line_number": 5,
+          "context": "onse } from \"next/server\";\n\nexport async function middleware(request: NextRequest) {\n\tlet supabaseResponse = Ne"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/middleware.ts",
+          "line_number": 5,
+          "context": "onse } from \"next/server\";\n\nexport async function middleware(request: NextRequest) {\n\tlet supabaseResponse = Ne"
+        }
+      ]
+    }
+  ],
+  "graph": {
+    "node": {
+      "id": "1aba922f6e4b",
+      "label": "middleware.ts",
+      "path": "middleware.ts",
+      "type": "file",
+      "isHub": true,
+      "metrics": {
+        "functions": 3,
+        "references": 9,
+        "dependencies": 0,
+        "external_packages": 3
+      },
+      "group": ".",
+      "centrality": 9,
+      "size": 28
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "@supabase",
+        "next",
+        "@"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": [
+      {
+        "source": "de7609602410",
+        "target": "1aba922f6e4b",
+        "type": "function_call",
+        "weight": 2,
+        "function": "middleware"
+      },
+      {
+        "source": "de7609602410",
+        "target": "1aba922f6e4b",
+        "type": "function_call",
+        "weight": 2,
+        "function": "middleware"
+      },
+      {
+        "source": "de7609602410",
+        "target": "1aba922f6e4b",
+        "type": "function_call",
+        "weight": 2,
+        "function": "middleware"
+      },
+      {
+        "source": "de7609602410",
+        "target": "1aba922f6e4b",
+        "type": "function_call",
+        "weight": 2,
+        "function": "middleware"
+      },
+      {
+        "source": "de7609602410",
+        "target": "1aba922f6e4b",
+        "type": "function_call",
+        "weight": 2,
+        "function": "middleware"
+      },
+      {
+        "source": "de7609602410",
+        "target": "1aba922f6e4b",
+        "type": "function_call",
+        "weight": 2,
+        "function": "middleware"
+      },
+      {
+        "source": "de7609602410",
+        "target": "1aba922f6e4b",
+        "type": "function_call",
+        "weight": 2,
+        "function": "middleware"
+      },
+      {
+        "source": "de7609602410",
+        "target": "1aba922f6e4b",
+        "type": "function_call",
+        "weight": 2,
+        "function": "middleware"
+      },
+      {
+        "source": "de7609602410",
+        "target": "1aba922f6e4b",
+        "type": "function_call",
+        "weight": 2,
+        "function": "middleware"
+      }
+    ]
+  },
+  "generated_at": "2026-02-22 21:39:39"
+}

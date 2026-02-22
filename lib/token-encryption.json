@@ -1,0 +1,181 @@
+{
+  "file_path": "lib/token-encryption.tsx",
+  "filename": "token-encryption.tsx",
+  "total_functions": 3,
+  "functions": [
+    {
+      "name": "SECRET_KEY",
+      "type": "function",
+      "file_path": "lib/token-encryption.tsx",
+      "line_start": 4,
+      "parameters": [
+        {
+          "name": "(",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function SECRET_KEY",
+      "references": []
+    },
+    {
+      "name": "encryptToken",
+      "type": "function",
+      "file_path": "lib/token-encryption.tsx",
+      "line_start": 29,
+      "parameters": [
+        {
+          "name": "{ token }: { token: string }",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function encryptToken",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/api/supabase/connected_accounts.tsx",
+          "line_number": 93,
+          "context": "e = await createClient();\n\tconst encryptedToken = encryptToken({ token: code });\n\tconst { data, error } = await s"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/lib/token-encryption.tsx",
+          "line_number": 29,
+          "context": ");\n\t}\n\n\treturn keyBuffer;\n})();\n\nexport function encryptToken({ token }: { token: string }) {\n\ttry {\n\t\tconst iv"
+        }
+      ]
+    },
+    {
+      "name": "decryptToken",
+      "type": "function",
+      "file_path": "lib/token-encryption.tsx",
+      "line_start": 45,
+      "parameters": [
+        {
+          "name": "{ encryptedData }: { encryptedData: string }",
+          "type": "any"
+        }
+      ],
+      "return_type": "any",
+      "description": "Function decryptToken",
+      "references": [
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/api/supabase/connected_accounts.tsx",
+          "line_number": 126,
+          "context": "d for this account\" };\n\t}\n\tconst decryptedToken = decryptToken({\n\t\tencryptedData: data.access_token,\n\t});\n\treturn"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/app/api/instagram/insights/route.ts",
+          "line_number": 20,
+          "context": "ur token decryption here\n\t\t// const accessToken = decryptToken(encryptedToken);\n\t\tconst accessToken = encryptedTo"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/lib/token-encryption.tsx",
+          "line_number": 45,
+          "context": "\"Token encryption failed\");\n\t}\n}\n\nexport function decryptToken({ encryptedData }: { encryptedData: string }) {\n\tt"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 91,
+          "context": "g, accessToken: string) {\n\tconst decryptedToken = decryptToken({\n\t\tencryptedData: accessToken,\n\t});\n\tconst respon"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 116,
+          "context": "sToken: string) {\n\ttry {\n\t\tconst decryptedToken = decryptToken({\n\t\t\tencryptedData: accessToken,\n\t\t});\n\n\t\tconst re"
+        },
+        {
+          "file_path": "/Users/bitsage/Freelance_Projects/socinx-stack/socinx/api/instagram/instagram-api.ts",
+          "line_number": 22,
+          "context": "sToken: string) {\n\ttry {\n\t\tconst decryptedToken = decryptToken({\n\t\t\tencryptedData: accessToken,\n\t\t});\n\n\t\tconst re"
+        }
+      ]
+    }
+  ],
+  "graph": {
+    "node": {
+      "id": "ddfd28c788ed",
+      "label": "token-encryption.tsx",
+      "path": "lib/token-encryption.tsx",
+      "type": "util",
+      "isHub": true,
+      "metrics": {
+        "functions": 3,
+        "references": 8,
+        "dependencies": 0,
+        "external_packages": 1
+      },
+      "group": "lib",
+      "centrality": 8,
+      "size": 26
+    },
+    "dependencies": {
+      "imports": [],
+      "local_imports": [],
+      "external_packages": [
+        "crypto"
+      ],
+      "functions_used": [],
+      "classes_used": []
+    },
+    "local_connections": [],
+    "usage_by_others": [
+      {
+        "source": "a579490ab99f",
+        "target": "ddfd28c788ed",
+        "type": "function_call",
+        "weight": 2,
+        "function": "encryptToken"
+      },
+      {
+        "source": "6928d3d33ec1",
+        "target": "ddfd28c788ed",
+        "type": "function_call",
+        "weight": 2,
+        "function": "encryptToken"
+      },
+      {
+        "source": "a579490ab99f",
+        "target": "ddfd28c788ed",
+        "type": "function_call",
+        "weight": 2,
+        "function": "decryptToken"
+      },
+      {
+        "source": "eec57021b90d",
+        "target": "ddfd28c788ed",
+        "type": "function_call",
+        "weight": 2,
+        "function": "decryptToken"
+      },
+      {
+        "source": "6928d3d33ec1",
+        "target": "ddfd28c788ed",
+        "type": "function_call",
+        "weight": 2,
+        "function": "decryptToken"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "ddfd28c788ed",
+        "type": "function_call",
+        "weight": 2,
+        "function": "decryptToken"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "ddfd28c788ed",
+        "type": "function_call",
+        "weight": 2,
+        "function": "decryptToken"
+      },
+      {
+        "source": "c55461bd4e14",
+        "target": "ddfd28c788ed",
+        "type": "function_call",
+        "weight": 2,
+        "function": "decryptToken"
+      }
+    ]
+  },
+  "generated_at": "2026-02-22 21:47:53"
+}
